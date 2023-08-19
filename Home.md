@@ -1,5 +1,7 @@
 Welcome to the Parcial-2 wiki!
 
+The who is the same (a student of Systems Engineering in seventh semester) in the next four situations:
+
 Situation | What | How | Why
 -- | -- | -- | --
 1 | The student is arranging a meeting   with his partner to study before an exam. | He writes a message to his partner   via WhatsApp and then they reach an agreement regarding the hour and the   place to meeting.   The student feels good when his   partner answers to him, but he has some anxiety because sometimes is   difficult to find the ideal hour and place. | He needs to study for the exam,   and he feels good studying in the company of his partner. Also, he feels the   necessity to conversate with someone known.
