@@ -762,10 +762,6 @@ table.MsoTableGrid
 	mso-font-kerning:1.0pt;
 	mso-ligatures:standardcontextual;
 	mso-fareast-language:EN-US;}
-</style>
-<![endif]-->
-</head>
-
 <body lang=ES-CO style='tab-interval:35.4pt;word-wrap:break-word'>
 <!--StartFragment-->
 
